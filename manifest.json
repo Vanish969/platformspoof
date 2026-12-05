@@ -1,9 +1,9 @@
 {
   "name": "Platform Spoof",
-  "description": "Makes Discord see you as online on desktop, web, Android or iOS",
+  "description": "Makes Discord see you as online on desktop, web, Android, iOS or PS5",
   "authors": [{ "name": "Cloud" }, { "name": "Vanish" }],
   "main": "index.js",
-  "hash": "v1",
+  "hash": "v3",
   "vendetta": {
     "icon": "ionicons/desktop"
   }
